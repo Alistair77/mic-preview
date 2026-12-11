@@ -722,7 +722,8 @@ img.layout-module__QQT-AG__mark {
 }
 
 .layout-module__QQT-AG__masthead .layout-module__QQT-AG__markMasthead {
-  height: var(--wordmark-h);
+  display: block;
+  height: calc(var(--wordmark-h) * 1.65);
 }
 
 .layout-module__QQT-AG__headerTools {
